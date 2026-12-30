@@ -22,6 +22,7 @@ expo-env.d.ts
 .metro-health-check*
 
 # debug
+*.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
@@ -30,8 +31,27 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+.npmrc
+*.keystore
+*.pfx
+*.der
+*.crt
+credentials*.json
+*service-account*.json
+*serviceAccount*.json
+*.token
+*.secret
+.claude/
+.credentials/
+google-services.json
+GoogleService-Info.plist
+*.apk
+*.aab
+*.ipa
 
 # typescript
 *.tsbuildinfo

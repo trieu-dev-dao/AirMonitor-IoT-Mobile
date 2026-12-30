@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Air_MQTT_Mobile",
+    "name": "AirMonitor",
     "slug": "Air_MQTT_Mobile",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,15 +11,28 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#15372a",
+        "foregroundImage": "./assets/android-icon-foreground.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.trieudevdao.airmonitor",
+      "versionCode": 1
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router"],
+    "scheme": "airmonitor",
+    "backgroundColor": "#f4f6f2",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "717728f6-20c3-4c66-b84d-ab9678e6bd70"
+      }
     }
   }
 }

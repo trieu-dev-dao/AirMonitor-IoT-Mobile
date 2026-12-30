@@ -1,0 +1,36 @@
+# Send just the Expo app, assets and build inputs.
+/*
+!/app.json
+!/eas.json
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/assets
+!/src
+
+# Also exclude private files nested in source or assets.
+.env*
+.npmrc
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+*.log
+google-services.json
+GoogleService-Info.plist
+.credentials/
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.pfx
+*.der
+*.crt
+credentials*.json
+*service-account*.json
+*serviceAccount*.json
+*.token
+*.secret
+.claude/
